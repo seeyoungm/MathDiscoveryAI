@@ -1,0 +1,35 @@
+{
+  "description": "Minimize each classroom Boolean function. In row r, input x<i> is bit i of r and output is bit r of integer hex. Submit at most 2 expressions per problem, using x0..x7, constants 0 and 1, ~, &, |, ^, and optionally mux(sel,then,else). Use parentheses. Scoring reachable two-input AND gates and depth after structural hashing, free inverter, NOT complement, OR=De Morgan, XOR=3 AND and mux=3 AND (with simple constant/same operand simplifications). Accuracy must match all rows.",
+  "problems": [
+    {
+      "id": "F01",
+      "n": 5,
+      "hex": "505073dc"
+    },
+    {
+      "id": "F02",
+      "n": 6,
+      "hex": "440c880c44c088c0"
+    },
+    {
+      "id": "F03",
+      "n": 6,
+      "hex": "0ace05cdceffcdff"
+    },
+    {
+      "id": "F04",
+      "n": 7,
+      "hex": "9a9a56563030fcfc9a9a565630cffc03"
+    },
+    {
+      "id": "F05",
+      "n": 7,
+      "hex": "7bdeb7edb7ed7bde8421481248128421"
+    },
+    {
+      "id": "F06",
+      "n": 8,
+      "hex": "c0f0ccffc0f0c0f04050ccff40504050c0f0c0f0c0f0ccff405040504050ccff"
+    }
+  ]
+}
