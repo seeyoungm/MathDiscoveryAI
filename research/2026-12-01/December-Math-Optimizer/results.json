@@ -1,0 +1,1829 @@
+{
+  "protocol": {
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "families": [
+      "panel",
+      "classifier",
+      "routing"
+    ],
+    "inputs": 7,
+    "outputs": 3,
+    "order_attempts": 48,
+    "joint_candidate_budget": 192,
+    "score": "union of reachable AND nodes; constrain depth not to exceed independently optimized reference",
+    "controls": [
+      "best per-output over truth-equivalent minimized SOP/POS and fixed-order Shannon portfolio then hash share",
+      "shared-score independent sampling under same evaluation budget"
+    ],
+    "treatment": "shared-score multistart single/pair-coordinate proposals under same evaluation budget",
+    "interpretation": "win=less area than strongest control at same-or-lower depth; exact equivalence required; no optimality, production-EDA, or LLM claim"
+  },
+  "protocol_sha256": "9cf50e4d11a55bc9382ba2a813ac002db779e32cc78d6272696515d85c564b04",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "records": [
+    {
+      "pool_oracle_and_depth": [
+        17,
+        4
+      ],
+      "family": "panel",
+      "seed": 101,
+      "pool_ms": 87.709091,
+      "pool_sizes": [
+        47,
+        50,
+        47
+      ],
+      "viable_pool_sizes": [
+        20,
+        2,
+        20
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x3333000022220000f3f3f0f0a2a2a0a0",
+        "0x3300000022000000f300f000a200a000",
+        "0x33330000222200007373707022222020"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            24,
+            8
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "shannon:8"
+          ],
+          "file": "panel-101-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            24,
+            8
+          ],
+          "scored": 192,
+          "draws": 228,
+          "ms": 0.800464,
+          "choice": [
+            "pos",
+            "pos",
+            "shannon:8"
+          ],
+          "file": "panel-101-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            17,
+            4
+          ],
+          "scored": 192,
+          "draws": 245,
+          "ms": 0.772111,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-101-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        20,
+        4
+      ],
+      "family": "panel",
+      "seed": 102,
+      "pool_ms": 76.215174,
+      "pool_sizes": [
+        50,
+        48,
+        48
+      ],
+      "viable_pool_sizes": [
+        2,
+        2,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xf0a00000f3a233220000000000000000",
+        "0xf0a00000f1a03120f0a00000f1a03120",
+        "0xa00000f3a2332200a00000f3a23322"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            27,
+            4
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "sop",
+            "pos"
+          ],
+          "file": "panel-102-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            20,
+            4
+          ],
+          "scored": 8,
+          "draws": 8,
+          "ms": 0.054271,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-102-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            20,
+            4
+          ],
+          "scored": 8,
+          "draws": 25,
+          "ms": 0.095374,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-102-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        19,
+        4
+      ],
+      "family": "panel",
+      "seed": 103,
+      "pool_ms": 82.401519,
+      "pool_sizes": [
+        50,
+        48,
+        48
+      ],
+      "viable_pool_sizes": [
+        2,
+        2,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x4040000040f00004444000044ff0000",
+        "0x4040404040504054444444444f544f5",
+        "0x4040404040f040f0044004400ff00ff"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            19,
+            4
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-103-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            19,
+            4
+          ],
+          "scored": 8,
+          "draws": 29,
+          "ms": 0.075864,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-103-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            19,
+            4
+          ],
+          "scored": 8,
+          "draws": 45,
+          "ms": 0.099279,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-103-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        17,
+        4
+      ],
+      "family": "panel",
+      "seed": 104,
+      "pool_ms": 67.477726,
+      "pool_sizes": [
+        49,
+        47,
+        47
+      ],
+      "viable_pool_sizes": [
+        2,
+        2,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xf08000008080f080f0808080808",
+        "0xff0000008800ff88ff0088888800",
+        "0xff8800008888ff88ff8888888888"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            25,
+            4
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "sop",
+            "sop"
+          ],
+          "file": "panel-104-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            17,
+            4
+          ],
+          "scored": 8,
+          "draws": 14,
+          "ms": 0.198689,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-104-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            17,
+            4
+          ],
+          "scored": 8,
+          "draws": 33,
+          "ms": 0.087992,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-104-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        19,
+        4
+      ],
+      "family": "panel",
+      "seed": 105,
+      "pool_ms": 67.782759,
+      "pool_sizes": [
+        49,
+        49,
+        49
+      ],
+      "viable_pool_sizes": [
+        17,
+        19,
+        22
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x30f0000030f022aa32fa22aa32fa",
+        "0x30a0000030a022aa32aa22aa32aa",
+        "0x30f0000030f020a830f820a830f8"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            25,
+            8
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "shannon:46"
+          ],
+          "file": "panel-105-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            25,
+            8
+          ],
+          "scored": 192,
+          "draws": 193,
+          "ms": 0.839553,
+          "choice": [
+            "pos",
+            "pos",
+            "shannon:46"
+          ],
+          "file": "panel-105-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            25,
+            8
+          ],
+          "scored": 192,
+          "draws": 206,
+          "ms": 0.77138,
+          "choice": [
+            "pos",
+            "pos",
+            "shannon:46"
+          ],
+          "file": "panel-105-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        15,
+        4
+      ],
+      "family": "panel",
+      "seed": 106,
+      "pool_ms": 56.849362,
+      "pool_sizes": [
+        50,
+        50,
+        50
+      ],
+      "viable_pool_sizes": [
+        25,
+        21,
+        21
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xff00cc0000000011ff00cc11550044",
+        "0xcc0000000055ff44cc55554444",
+        "0xff00cc0000000055ff44cc55554444"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            22,
+            8
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "shannon:46",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-106-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            22,
+            8
+          ],
+          "scored": 192,
+          "draws": 194,
+          "ms": 0.945542,
+          "choice": [
+            "shannon:46",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-106-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            15,
+            4
+          ],
+          "scored": 192,
+          "draws": 200,
+          "ms": 0.809367,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-106-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        18,
+        4
+      ],
+      "family": "panel",
+      "seed": 107,
+      "pool_ms": 72.246723,
+      "pool_sizes": [
+        49,
+        49,
+        50
+      ],
+      "viable_pool_sizes": [
+        2,
+        2,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x3030000030f000f03333000033ff00ff",
+        "0x3030000030f000003333000033ff000f",
+        "0x10100000105000501111000011550055"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            18,
+            4
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-107-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            18,
+            4
+          ],
+          "scored": 8,
+          "draws": 16,
+          "ms": 0.063355,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-107-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            18,
+            4
+          ],
+          "scored": 8,
+          "draws": 25,
+          "ms": 0.079099,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-107-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        19,
+        4
+      ],
+      "family": "panel",
+      "seed": 108,
+      "pool_ms": 69.868526,
+      "pool_sizes": [
+        50,
+        46,
+        46
+      ],
+      "viable_pool_sizes": [
+        2,
+        20,
+        18
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xd0c000005000000ddcc00005500",
+        "0xd000d0005000500ddc0ddc055005500",
+        "0xd0c0d0c05000500ddccddcc00000000"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            25,
+            8
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "shannon:6",
+            "pos"
+          ],
+          "file": "panel-108-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            19,
+            4
+          ],
+          "scored": 192,
+          "draws": 220,
+          "ms": 0.787645,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "panel-108-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            25,
+            8
+          ],
+          "scored": 192,
+          "draws": 281,
+          "ms": 0.802006,
+          "choice": [
+            "pos",
+            "shannon:6",
+            "pos"
+          ],
+          "file": "panel-108-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        20,
+        4
+      ],
+      "family": "classifier",
+      "seed": 101,
+      "pool_ms": 92.424434,
+      "pool_sizes": [
+        40,
+        42,
+        49
+      ],
+      "viable_pool_sizes": [
+        40,
+        42,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x10100000101000005151101051511010",
+        "0x3030000000000000f3f33030",
+        "0x3000000030300000f3003000f3f33030"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            35,
+            7
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "shannon:0",
+            "shannon:8",
+            "pos"
+          ],
+          "file": "classifier-101-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            28,
+            7
+          ],
+          "scored": 192,
+          "draws": 197,
+          "ms": 0.852683,
+          "choice": [
+            "pos",
+            "shannon:13",
+            "pos"
+          ],
+          "file": "classifier-101-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            28,
+            7
+          ],
+          "scored": 192,
+          "draws": 229,
+          "ms": 0.89744,
+          "choice": [
+            "pos",
+            "shannon:45",
+            "pos"
+          ],
+          "file": "classifier-101-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        25,
+        5
+      ],
+      "family": "classifier",
+      "seed": 102,
+      "pool_ms": 56.75422,
+      "pool_sizes": [
+        40,
+        50,
+        47
+      ],
+      "viable_pool_sizes": [
+        2,
+        1,
+        1
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x51511010555551515151101055555151",
+        "0x30300000f3f330301030000051f31030",
+        "0xf3f33030fffff3f35151101055555151"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            25,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-102-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            25,
+            5
+          ],
+          "scored": 2,
+          "draws": 2,
+          "ms": 0.034903,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-102-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            25,
+            5
+          ],
+          "scored": 2,
+          "draws": 5,
+          "ms": 0.043245,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-102-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        25,
+        5
+      ],
+      "family": "classifier",
+      "seed": 103,
+      "pool_ms": 55.754194,
+      "pool_sizes": [
+        37,
+        50,
+        47
+      ],
+      "viable_pool_sizes": [
+        2,
+        1,
+        1
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x40d040d0d0f0d0f040d040d0d0f0d0f0",
+        "0x44004444dd44dd0044004044dd40d0",
+        "0x44dd40d0ddffd0f044dd40d0ddffd0f0"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            25,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-103-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            25,
+            5
+          ],
+          "scored": 2,
+          "draws": 2,
+          "ms": 0.038417,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-103-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            25,
+            5
+          ],
+          "scored": 2,
+          "draws": 3,
+          "ms": 0.048483,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-103-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        17,
+        7
+      ],
+      "family": "classifier",
+      "seed": 104,
+      "pool_ms": 128.219466,
+      "pool_sizes": [
+        38,
+        49,
+        36
+      ],
+      "viable_pool_sizes": [
+        38,
+        2,
+        36
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xee88000088000000ee88000088000000",
+        "0x88008800000000008800080000000000",
+        "0xee88ee88880088000000000000000000"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            27,
+            7
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "shannon:5",
+            "pos",
+            "shannon:1"
+          ],
+          "file": "classifier-104-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            21,
+            7
+          ],
+          "scored": 192,
+          "draws": 197,
+          "ms": 2.531117,
+          "choice": [
+            "shannon:28",
+            "pos",
+            "shannon:28"
+          ],
+          "file": "classifier-104-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            18,
+            7
+          ],
+          "scored": 192,
+          "draws": 228,
+          "ms": 0.724419,
+          "choice": [
+            "shannon:9",
+            "pos",
+            "shannon:9"
+          ],
+          "file": "classifier-104-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        25,
+        4
+      ],
+      "family": "classifier",
+      "seed": 105,
+      "pool_ms": 105.812151,
+      "pool_sizes": [
+        41,
+        50,
+        48
+      ],
+      "viable_pool_sizes": [
+        41,
+        2,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x8080000080808080c8c88080c8c8",
+        "0xa0800000a0a0",
+        "0xa0000000a0a0a000fa00a0a0fafa"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            30,
+            7
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "shannon:17",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-105-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            25,
+            4
+          ],
+          "scored": 164,
+          "draws": 937,
+          "ms": 1.281428,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-105-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            25,
+            4
+          ],
+          "scored": 164,
+          "draws": 1056,
+          "ms": 1.560056,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-105-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        22,
+        4
+      ],
+      "family": "classifier",
+      "seed": 106,
+      "pool_ms": 113.707748,
+      "pool_sizes": [
+        50,
+        50,
+        38
+      ],
+      "viable_pool_sizes": [
+        2,
+        2,
+        38
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x5000550000000050f055ff00500055",
+        "0x51005500000000",
+        "0x110011000000001133113300110011"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            30,
+            7
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "shannon:4"
+          ],
+          "file": "classifier-106-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            22,
+            4
+          ],
+          "scored": 152,
+          "draws": 897,
+          "ms": 1.200435,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-106-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            22,
+            4
+          ],
+          "scored": 152,
+          "draws": 1260,
+          "ms": 1.685565,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-106-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        18,
+        5
+      ],
+      "family": "classifier",
+      "seed": 107,
+      "pool_ms": 62.278559,
+      "pool_sizes": [
+        41,
+        47,
+        40
+      ],
+      "viable_pool_sizes": [
+        2,
+        1,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x30f00030f0f030f030f00030f0f030f",
+        "0x33ff0033ffff33ff1155001155551155",
+        "0x33ff0033ffff33ff0000000000000000"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-107-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 4,
+          "draws": 15,
+          "ms": 0.061302,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-107-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 4,
+          "draws": 20,
+          "ms": 0.067391,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-107-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        26,
+        5
+      ],
+      "family": "classifier",
+      "seed": 108,
+      "pool_ms": 56.884085,
+      "pool_sizes": [
+        37,
+        50,
+        49
+      ],
+      "viable_pool_sizes": [
+        2,
+        1,
+        1
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xf0d0f0d0d040d040f0d0f0d0d040d040",
+        "0xdd44dd4444004400d040dd4440004400",
+        "0xf0d0ffddd040dd44f0d0ffddd040dd44"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            26,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-108-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            26,
+            5
+          ],
+          "scored": 2,
+          "draws": 2,
+          "ms": 0.03972,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-108-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            26,
+            5
+          ],
+          "scored": 2,
+          "draws": 5,
+          "ms": 0.048643,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "classifier-108-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        15,
+        4
+      ],
+      "family": "routing",
+      "seed": 101,
+      "pool_ms": 52.857798,
+      "pool_sizes": [
+        38,
+        34,
+        43
+      ],
+      "viable_pool_sizes": [
+        2,
+        2,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xf500f000f500ff00f500f000f500ff00",
+        "0xff000000ff000f00ff00f000ff00ff00",
+        "0x3535000035350f0f353500003535ffff"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            15,
+            4
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-101-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            15,
+            4
+          ],
+          "scored": 8,
+          "draws": 19,
+          "ms": 0.069515,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-101-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            15,
+            4
+          ],
+          "scored": 8,
+          "draws": 32,
+          "ms": 0.208464,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-101-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        19,
+        5
+      ],
+      "family": "routing",
+      "seed": 102,
+      "pool_ms": 57.440942,
+      "pool_sizes": [
+        38,
+        49,
+        44
+      ],
+      "viable_pool_sizes": [
+        9,
+        2,
+        6
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xf7f73737f7f737370000000000000000",
+        "0xc4c70407f4f7343700000000f4f73437",
+        "0x44470407747734374447040774773437"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            24,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "shannon:47"
+          ],
+          "file": "routing-102-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            19,
+            5
+          ],
+          "scored": 108,
+          "draws": 508,
+          "ms": 1.367056,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-102-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            19,
+            5
+          ],
+          "scored": 108,
+          "draws": 1320,
+          "ms": 3.149107,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-102-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        18,
+        5
+      ],
+      "family": "routing",
+      "seed": 103,
+      "pool_ms": 59.727161,
+      "pool_sizes": [
+        30,
+        49,
+        44
+      ],
+      "viable_pool_sizes": [
+        11,
+        2,
+        4
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xe4e40000ffff0000e4e40000ffff0000",
+        "0xe4e400e4aaff00ffe4e400e400550055",
+        "0xe0e0e0e0aaffaaffe0e0e0e000550055"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-103-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 88,
+          "draws": 281,
+          "ms": 0.527824,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-103-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 88,
+          "draws": 1235,
+          "ms": 2.049873,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-103-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        16,
+        5
+      ],
+      "family": "routing",
+      "seed": 104,
+      "pool_ms": 58.112512,
+      "pool_sizes": [
+        35,
+        49,
+        36
+      ],
+      "viable_pool_sizes": [
+        14,
+        2,
+        12
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xf0f0f0a0a0f0a0a0f0f0f0a0a0f0a0a",
+        "0xcdcfcd8a88cf888acd45cd0088458800",
+        "0xf0f0f0a0f0f0f0a0f050f000f050f00"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            16,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-104-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            16,
+            5
+          ],
+          "scored": 192,
+          "draws": 252,
+          "ms": 0.988867,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-104-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            16,
+            5
+          ],
+          "scored": 192,
+          "draws": 352,
+          "ms": 0.936259,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-104-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        19,
+        5
+      ],
+      "family": "routing",
+      "seed": 105,
+      "pool_ms": 82.001981,
+      "pool_sizes": [
+        35,
+        50,
+        45
+      ],
+      "viable_pool_sizes": [
+        13,
+        2,
+        6
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xffaaeeee00000000ffaaeeee",
+        "0x5000e0e05500e4e4f0a0e0e0ffaae4e4",
+        "0x5500e4e45500e4e4ff00e4e4ff00e4e4"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            24,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "shannon:9"
+          ],
+          "file": "routing-105-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            19,
+            5
+          ],
+          "scored": 156,
+          "draws": 781,
+          "ms": 1.956683,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-105-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            19,
+            5
+          ],
+          "scored": 156,
+          "draws": 2697,
+          "ms": 4.335421,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-105-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        18,
+        5
+      ],
+      "family": "routing",
+      "seed": 106,
+      "pool_ms": 50.062904,
+      "pool_sizes": [
+        50,
+        50,
+        38
+      ],
+      "viable_pool_sizes": [
+        5,
+        2,
+        10
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x333333330000ffff00ff00ff00005555",
+        "0x303330330000f0ff00ff00ff50555055",
+        "0x303030300000f0f0f0f0f0f0f0f0f0f0"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-106-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 100,
+          "draws": 383,
+          "ms": 0.854225,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-106-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 100,
+          "draws": 654,
+          "ms": 1.159484,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-106-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        15,
+        4
+      ],
+      "family": "routing",
+      "seed": 107,
+      "pool_ms": 53.980326,
+      "pool_sizes": [
+        35,
+        45,
+        36
+      ],
+      "viable_pool_sizes": [
+        2,
+        2,
+        2
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0x45554555455545550155015501550155",
+        "0xcf33cf00cfffcfcc0333030003330300",
+        "0x55115511555555551111111111551155"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            15,
+            4
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-107-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            15,
+            4
+          ],
+          "scored": 8,
+          "draws": 16,
+          "ms": 0.134211,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-107-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            15,
+            4
+          ],
+          "scored": 8,
+          "draws": 25,
+          "ms": 0.151648,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-107-sharing.aag"
+        }
+      }
+    },
+    {
+      "pool_oracle_and_depth": [
+        18,
+        5
+      ],
+      "family": "routing",
+      "seed": 108,
+      "pool_ms": 52.973292,
+      "pool_sizes": [
+        37,
+        50,
+        43
+      ],
+      "viable_pool_sizes": [
+        12,
+        2,
+        3
+      ],
+      "rows_checked": 384,
+      "table_hex": [
+        "0xddfc0000ddfc0000ddfc0000ddfc",
+        "0xddfcddfc000011fcdd30dd3000001130",
+        "0xdcfcdcfc10fc10fcdc30dc3010301030"
+      ],
+      "methods": {
+        "reference": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 0,
+          "draws": 0,
+          "ms": 0,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-108-reference.aag"
+        },
+        "random": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 72,
+          "draws": 404,
+          "ms": 1.055067,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-108-random.aag"
+        },
+        "sharing": {
+          "and_depth": [
+            18,
+            5
+          ],
+          "scored": 72,
+          "draws": 558,
+          "ms": 1.016089,
+          "choice": [
+            "pos",
+            "pos",
+            "pos"
+          ],
+          "file": "routing-108-sharing.aag"
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "all": {
+      "n": 24,
+      "area_totals": {
+        "reference": 549,
+        "random": 492,
+        "sharing": 481
+      },
+      "sharing_area_wtl_vs_random": [
+        3,
+        20,
+        1
+      ],
+      "sharing_strict_area_no_deeper": 3,
+      "sharing_deeper_than_random": 1,
+      "rows_checked": 9216
+    },
+    "panel": {
+      "n": 8,
+      "area_totals": {
+        "reference": 185,
+        "random": 164,
+        "sharing": 156
+      },
+      "sharing_area_wtl_vs_random": [
+        2,
+        5,
+        1
+      ],
+      "sharing_strict_area_no_deeper": 2,
+      "sharing_deeper_than_random": 1,
+      "rows_checked": 3072
+    },
+    "classifier": {
+      "n": 8,
+      "area_totals": {
+        "reference": 216,
+        "random": 190,
+        "sharing": 187
+      },
+      "sharing_area_wtl_vs_random": [
+        1,
+        7,
+        0
+      ],
+      "sharing_strict_area_no_deeper": 1,
+      "sharing_deeper_than_random": 0,
+      "rows_checked": 3072
+    },
+    "routing": {
+      "n": 8,
+      "area_totals": {
+        "reference": 148,
+        "random": 138,
+        "sharing": 138
+      },
+      "sharing_area_wtl_vs_random": [
+        0,
+        8,
+        0
+      ],
+      "sharing_strict_area_no_deeper": 0,
+      "sharing_deeper_than_random": 0,
+      "rows_checked": 3072
+    }
+  }
+}

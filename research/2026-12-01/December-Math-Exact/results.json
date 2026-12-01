@@ -1,0 +1,4666 @@
+{
+  "protocol_seed": 621127,
+  "four_five_input_bounded_scope": {
+    "4": {
+      "gate_cap": 5,
+      "all_truth_tables_within_cap": 10054,
+      "truth_tables_total": 65536,
+      "full_support_tables_within_cap": 9184,
+      "witness_rows": 80432,
+      "catalog_and_verify_s": 2.761,
+      "attempts": [
+        "layer=1 attempted=24",
+        "layer=2 attempted=960",
+        "layer=3 attempted=47520",
+        "layer=4 attempted=2909088",
+        "layer=5 attempted=218421504"
+      ],
+      "counts_by_optimum": {
+        "3": 416,
+        "4": 960,
+        "5": 3216
+      },
+      "sample": 192,
+      "optimal": 83,
+      "sums": [
+        911,
+        768
+      ],
+      "lower_gate_no_depth_penalty": 109
+    },
+    "5": {
+      "gate_cap": 4,
+      "all_truth_tables_within_cap": 30896,
+      "truth_tables_total": 4294967296,
+      "full_support_tables_within_cap": 15104,
+      "witness_rows": 494336,
+      "catalog_and_verify_s": 0.759,
+      "attempts": [
+        "layer=1 attempted=40",
+        "layer=2 attempted=2400",
+        "layer=3 attempted=178080",
+        "layer=4 attempted=16177280"
+      ],
+      "counts_by_optimum": {
+        "4": 7552
+      },
+      "sample": 64,
+      "optimal": 14,
+      "sums": [
+        311,
+        256
+      ],
+      "lower_gate_no_depth_penalty": 46
+    }
+  },
+  "sample": [
+    {
+      "n": 4,
+      "truth_hex": "aaba",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "afae",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5450",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "aaae",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "efaa",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5d00",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fc54",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5554",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3200",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "2aaa",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "aa08",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "b0f0",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ffdc",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f040",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "c0ea",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ce",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "444",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "c8cc",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "88c8",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4044",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "302",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4544",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "32fa",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "7770",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "8aaa",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f100",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "1110",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4404",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "cc8c",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "1050",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ecfc",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5010",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "7530",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "dc50",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5540",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f8fa",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "1f00",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "30ba",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "feee",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ea00",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "a8fc",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "eee",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3310",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f7f0",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fff2",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "cd00",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "80c0",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "2a0a",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "80a0",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "eeae",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "40c",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ff4c",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "c0d0",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        3,
+        3
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "eeec",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ffb0",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "1030",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3010",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        3,
+        3
+      ],
+      "conventional": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "a0ec",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ccfe",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ce0a",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "aa02",
+      "optimum": 3,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5d0c",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ba30",
+      "optimum": 3,
+      "depth_at_optimum": 2,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        3,
+        2
+      ],
+      "conventional": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "a2f0",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "8d00",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "33a2",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "88dc",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "2a20",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5f02",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3120",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "70fa",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "b8aa",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "e2c0",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ccca",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4fc",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5f44",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "aa32",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "e4f4",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "c0a0",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "feba",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ce02",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "efec",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f0a2",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fbc8",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "32aa",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "a022",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ecaa",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f8d8",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "cfc8",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "a8b8",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "bb0a",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "1b0a",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "e2a2",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "e4f0",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5574",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        6,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "330a",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "cc54",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "10fc",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "1f0c",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "88d8",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "bbb8",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fc88",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "c0a",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "a0cc",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f088",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fc74",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "aca",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f0e4",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f4b0",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "b1a0",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ecc",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f504",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "bf30",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5750",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "30f4",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3202",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fad8",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f3d0",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "2aee",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "22fe",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f780",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "30fe",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "220a",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fe50",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f2a",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "8b88",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        4,
+        3
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3732",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        6,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "acbc",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "be",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "600",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3ffa",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "2310",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "dfd8",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "bf0a",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4c80",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "2302",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        6,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "e6c4",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f44c",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        8,
+        6
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "70a",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "202c",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        3
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "230",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "35f0",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "900",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fe0",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "e0c4",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        5
+      ],
+      "sop_pos": [
+        7,
+        3
+      ],
+      "conventional": [
+        7,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "38b8",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "e6ee",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3444",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        8,
+        4
+      ],
+      "conventional": [
+        7,
+        5
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "fa4a",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "2050",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5c0",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        3
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f750",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "7c70",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "8f08",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "33fe",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "320a",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "bbf8",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "9c8c",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "cc6e",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        6
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "e010",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "aa98",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "8fa0",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "d2f2",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        6
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4fb0",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        9,
+        5
+      ],
+      "sop_pos": [
+        9,
+        4
+      ],
+      "conventional": [
+        9,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4140",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "2d22",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        9,
+        6
+      ],
+      "sop_pos": [
+        11,
+        4
+      ],
+      "conventional": [
+        9,
+        6
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5430",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "5558",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "bbc8",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4c7c",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3534",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "3600",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "510",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "60",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "454c",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        7,
+        3
+      ],
+      "conventional": [
+        7,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4054",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        6,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "7170",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "cf04",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "6a",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "4c50",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f130",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "f1c",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "448c",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "dd0a",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        4
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "ee10",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        7,
+        4
+      ],
+      "conventional": [
+        7,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "54d0",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        4
+      ],
+      "sop_pos": [
+        7,
+        3
+      ],
+      "conventional": [
+        7,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "dcec",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "a400",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        4
+      ],
+      "sop_pos": [
+        6,
+        3
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "6366",
+      "optimum": 5,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        9,
+        5
+      ],
+      "sop_pos": [
+        10,
+        4
+      ],
+      "conventional": [
+        9,
+        5
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "38fc",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        5
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "truth_hex": "152a",
+      "optimum": 5,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "73003300",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "aa22aa20",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "700ff00",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "d0005000",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "a0a0800",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "5000d00",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ffff8000",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "33333010",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "c0f0c0d0",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "a8a0000",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "b030",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ffec0000",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "440444",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "50100000",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "22220222",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        4,
+        4
+      ],
+      "conventional": [
+        4,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "f0fcf0f8",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "af008c",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "4050000",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "fff0fbf0",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        7,
+        7
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "fffffff4",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        7
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "4040504",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ffffc0e0",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "f4fcf4f4",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "8c0c",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "fdfc5500",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        7
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "20aa",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "f0f080a0",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "f0c0a08",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "3b0a",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "dddc5550",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        7
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "aeaaaaaa",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "fa32f030",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ef0fee00",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        7
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "cccecece",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "cccc0004",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "faf2aa22",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        7
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "f0a0fcec",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        7
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "aa00bf00",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "51501100",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "400cc",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "f100f500",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ff00bf00",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        7
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "bfaa0000",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "5700",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "afaaafae",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "88888f88",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "a200ff00",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ffb0",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "51005500",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        4,
+        4
+      ],
+      "conventional": [
+        4,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "88aa8aaa",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "2222fff2",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        7
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "e0eeeeee",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        7
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ffe0ffa0",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "eaeaea",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "f1ff0000",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        6,
+        4
+      ],
+      "conventional": [
+        6,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ddccdfcc",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "aaaa0a02",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "5d005500",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        5,
+        5
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "eecceece",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "3000b0a0",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        7,
+        6
+      ],
+      "sop_pos": [
+        5,
+        3
+      ],
+      "conventional": [
+        5,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "3f003b00",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ccfceefe",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        8,
+        7
+      ],
+      "sop_pos": [
+        4,
+        3
+      ],
+      "conventional": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "ab00bb00",
+      "optimum": 4,
+      "depth_at_optimum": 4,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        5,
+        4
+      ],
+      "conventional": [
+        5,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "truth_hex": "30303010",
+      "optimum": 4,
+      "depth_at_optimum": 3,
+      "ordered_shannon": [
+        6,
+        6
+      ],
+      "sop_pos": [
+        4,
+        4
+      ],
+      "conventional": [
+        4,
+        4
+      ]
+    }
+  ]
+}

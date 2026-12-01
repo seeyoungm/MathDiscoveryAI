@@ -1,0 +1,86 @@
+[
+  {
+    "id": "F01",
+    "rows_checked": 32,
+    "without_subset_decomp": [
+      9,
+      6
+    ],
+    "with_subset_decomp": [
+      6,
+      4
+    ],
+    "without_ms": 0.610378,
+    "without_expr": "mux(x4,(x2&~x0),mux(x1,(~x3|(x2&~x0)),(x3|(x2&~x0))))"
+  },
+  {
+    "id": "F02",
+    "rows_checked": 64,
+    "without_subset_decomp": [
+      10,
+      5
+    ],
+    "with_subset_decomp": [
+      10,
+      5
+    ],
+    "without_ms": 1.931857,
+    "without_expr": "(x1&mux(x3,(x0^x4),(x2^x5)))"
+  },
+  {
+    "id": "F03",
+    "rows_checked": 64,
+    "without_subset_decomp": [
+      18,
+      8
+    ],
+    "with_subset_decomp": [
+      10,
+      4
+    ],
+    "without_ms": 3.086305,
+    "without_expr": "mux(x1,(~x3|(~x5|(~x2&(x0^~x4)))),mux(x2,(~x3&~x5),mux(x0,(x4|(~x3&~x5)),(~x4|(~x3&~x5)))))"
+  },
+  {
+    "id": "F04",
+    "rows_checked": 128,
+    "without_subset_decomp": [
+      16,
+      7
+    ],
+    "with_subset_decomp": [
+      10,
+      5
+    ],
+    "without_ms": 22.290754,
+    "without_expr": "mux(x1,(x4^mux(x5,~x0,(x3|x6))),(x2^mux(x5,x0,(~x3&~x6))))"
+  },
+  {
+    "id": "F05",
+    "rows_checked": 128,
+    "without_subset_decomp": [
+      17,
+      11
+    ],
+    "with_subset_decomp": [
+      16,
+      9
+    ],
+    "without_ms": 7.949512,
+    "without_expr": "(x6^mux(x1,(x3&(x0^(x2^(x4^~x5)))),(~x3&(x0^(x2^(x4^~x5))))))"
+  },
+  {
+    "id": "F06",
+    "rows_checked": 256,
+    "without_subset_decomp": [
+      16,
+      11
+    ],
+    "with_subset_decomp": [
+      9,
+      5
+    ],
+    "without_ms": 20.345947,
+    "without_expr": "mux(x2,mux(x0,mux(x6,(x1|~x3),(~x4&mux(x5,(x7&(x1|~x3)),(~x7&(x1|~x3))))),(x1|~x3)),(~x4&mux(x5,(x7&(x1|~x3)),(~x7&(x1|~x3)))))"
+  }
+]

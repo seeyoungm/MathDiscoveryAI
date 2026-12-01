@@ -1,0 +1,671 @@
+{
+  "payload_sha256": "fc847dd2a4d895bcef96fd9ca2242b0c15a2727eca3cfb296b069908e933967d",
+  "proposal_sha256": "16103a203570073db805acc5a0c3f308cd8c64abf297398c7fbefd63b0989f2e",
+  "results": [
+    {
+      "id": "F01",
+      "n": 5,
+      "rows": 32,
+      "no_ai": {
+        "method": "dnf",
+        "order": null,
+        "cost": [
+          7,
+          4
+        ],
+        "by_family": {
+          "dnf": {
+            "cost": [
+              7,
+              4
+            ],
+            "method": "dnf",
+            "order": null
+          },
+          "cnf": {
+            "cost": [
+              15,
+              5
+            ],
+            "method": "cnf",
+            "order": null
+          },
+          "anf": {
+            "cost": [
+              19,
+              8
+            ],
+            "method": "anf:17",
+            "order": null
+          },
+          "shannon": {
+            "cost": [
+              8,
+              6
+            ],
+            "method": "shannon",
+            "order": [
+              2,
+              0,
+              4,
+              1,
+              3
+            ]
+          },
+          "davio+": {
+            "cost": [
+              13,
+              8
+            ],
+            "method": "davio+",
+            "order": [
+              0,
+              2,
+              1,
+              3,
+              4
+            ]
+          },
+          "davio-": {
+            "cost": [
+              10,
+              7
+            ],
+            "method": "davio-",
+            "order": [
+              4,
+              1,
+              3,
+              0,
+              2
+            ]
+          }
+        },
+        "attempts": 394,
+        "distinct_serializations": 352,
+        "generate_score_verify_ms": 64.693744
+      },
+      "model": [
+        {
+          "expression": "(((((x1^x3))&~x4))|((x2&~x0)))",
+          "cost": [
+            6,
+            4
+          ],
+          "valid": true,
+          "first_mismatch": null,
+          "rows_checked": 32
+        }
+      ],
+      "model_best": [
+        6,
+        4
+      ],
+      "verdict": "WIN"
+    },
+    {
+      "id": "F02",
+      "n": 6,
+      "rows": 64,
+      "no_ai": {
+        "method": "shannon",
+        "order": [
+          1,
+          3,
+          0,
+          5,
+          4,
+          2
+        ],
+        "cost": [
+          10,
+          5
+        ],
+        "by_family": {
+          "dnf": {
+            "cost": [
+              15,
+              4
+            ],
+            "method": "dnf",
+            "order": null
+          },
+          "cnf": {
+            "cost": [
+              12,
+              5
+            ],
+            "method": "cnf",
+            "order": null
+          },
+          "anf": {
+            "cost": [
+              23,
+              8
+            ],
+            "method": "anf:0",
+            "order": null
+          },
+          "shannon": {
+            "cost": [
+              10,
+              5
+            ],
+            "method": "shannon",
+            "order": [
+              1,
+              3,
+              0,
+              5,
+              4,
+              2
+            ]
+          },
+          "davio+": {
+            "cost": [
+              13,
+              8
+            ],
+            "method": "davio+",
+            "order": [
+              1,
+              2,
+              5,
+              3,
+              0,
+              4
+            ]
+          },
+          "davio-": {
+            "cost": [
+              16,
+              10
+            ],
+            "method": "davio-",
+            "order": [
+              1,
+              4,
+              0,
+              3,
+              2,
+              5
+            ]
+          }
+        },
+        "attempts": 1602,
+        "distinct_serializations": 1249,
+        "generate_score_verify_ms": 192.050692
+      },
+      "model": [
+        {
+          "expression": "((mux(x3,((x0^x4)),((x2^x5))))&x1)",
+          "cost": [
+            10,
+            5
+          ],
+          "valid": true,
+          "first_mismatch": null,
+          "rows_checked": 64
+        }
+      ],
+      "model_best": [
+        10,
+        5
+      ],
+      "verdict": "TIE"
+    },
+    {
+      "id": "F03",
+      "n": 6,
+      "rows": 64,
+      "no_ai": {
+        "method": "dnf",
+        "order": null,
+        "cost": [
+          11,
+          5
+        ],
+        "by_family": {
+          "dnf": {
+            "cost": [
+              11,
+              5
+            ],
+            "method": "dnf",
+            "order": null
+          },
+          "cnf": {
+            "cost": [
+              28,
+              6
+            ],
+            "method": "cnf",
+            "order": null
+          },
+          "anf": {
+            "cost": [
+              40,
+              10
+            ],
+            "method": "anf:7",
+            "order": null
+          },
+          "shannon": {
+            "cost": [
+              13,
+              8
+            ],
+            "method": "shannon",
+            "order": [
+              2,
+              0,
+              4,
+              3,
+              5,
+              1
+            ]
+          },
+          "davio+": {
+            "cost": [
+              19,
+              13
+            ],
+            "method": "davio+",
+            "order": [
+              4,
+              0,
+              2,
+              3,
+              5,
+              1
+            ]
+          },
+          "davio-": {
+            "cost": [
+              19,
+              12
+            ],
+            "method": "davio-",
+            "order": [
+              4,
+              0,
+              2,
+              3,
+              5,
+              1
+            ]
+          }
+        },
+        "attempts": 1602,
+        "distinct_serializations": 1492,
+        "generate_score_verify_ms": 260.234452
+      },
+      "model": [
+        {
+          "expression": "(((((x0^~x4))&~x2))|(mux(x1,(~x3|~x5),(~x3&~x5))))",
+          "cost": [
+            10,
+            4
+          ],
+          "valid": true,
+          "first_mismatch": null,
+          "rows_checked": 64
+        }
+      ],
+      "model_best": [
+        10,
+        4
+      ],
+      "verdict": "WIN"
+    },
+    {
+      "id": "F04",
+      "n": 7,
+      "rows": 128,
+      "no_ai": {
+        "method": "davio-",
+        "order": [
+          0,
+          5,
+          4,
+          3,
+          6,
+          1,
+          2
+        ],
+        "cost": [
+          14,
+          7
+        ],
+        "by_family": {
+          "dnf": {
+            "cost": [
+              37,
+              6
+            ],
+            "method": "dnf",
+            "order": null
+          },
+          "cnf": {
+            "cost": [
+              38,
+              7
+            ],
+            "method": "cnf",
+            "order": null
+          },
+          "anf": {
+            "cost": [
+              20,
+              7
+            ],
+            "method": "anf:108",
+            "order": null
+          },
+          "shannon": {
+            "cost": [
+              14,
+              8
+            ],
+            "method": "shannon",
+            "order": [
+              1,
+              4,
+              2,
+              5,
+              3,
+              6,
+              0
+            ]
+          },
+          "davio+": {
+            "cost": [
+              19,
+              9
+            ],
+            "method": "davio+",
+            "order": [
+              5,
+              0,
+              2,
+              1,
+              3,
+              6,
+              4
+            ]
+          },
+          "davio-": {
+            "cost": [
+              14,
+              7
+            ],
+            "method": "davio-",
+            "order": [
+              0,
+              5,
+              4,
+              3,
+              6,
+              1,
+              2
+            ]
+          }
+        },
+        "attempts": 1666,
+        "distinct_serializations": 1409,
+        "generate_score_verify_ms": 321.336692
+      },
+      "model": [
+        {
+          "expression": "((mux(x1,x4,~x2))^~(mux(x5,x0,((~x3&~x6)))))",
+          "cost": [
+            10,
+            5
+          ],
+          "valid": true,
+          "first_mismatch": null,
+          "rows_checked": 128
+        }
+      ],
+      "model_best": [
+        10,
+        5
+      ],
+      "verdict": "WIN"
+    },
+    {
+      "id": "F05",
+      "n": 7,
+      "rows": 128,
+      "no_ai": {
+        "method": "shannon",
+        "order": [
+          6,
+          3,
+          1,
+          2,
+          4,
+          0,
+          5
+        ],
+        "cost": [
+          18,
+          12
+        ],
+        "by_family": {
+          "dnf": {
+            "cost": [
+              115,
+              8
+            ],
+            "method": "dnf",
+            "order": null
+          },
+          "cnf": {
+            "cost": [
+              115,
+              8
+            ],
+            "method": "cnf",
+            "order": null
+          },
+          "anf": {
+            "cost": [
+              32,
+              9
+            ],
+            "method": "anf:3",
+            "order": null
+          },
+          "shannon": {
+            "cost": [
+              18,
+              12
+            ],
+            "method": "shannon",
+            "order": [
+              6,
+              3,
+              1,
+              2,
+              4,
+              0,
+              5
+            ]
+          },
+          "davio+": {
+            "cost": [
+              20,
+              12
+            ],
+            "method": "davio+",
+            "order": [
+              3,
+              1,
+              6,
+              4,
+              5,
+              0,
+              2
+            ]
+          },
+          "davio-": {
+            "cost": [
+              20,
+              12
+            ],
+            "method": "davio-",
+            "order": [
+              3,
+              1,
+              6,
+              4,
+              5,
+              0,
+              2
+            ]
+          }
+        },
+        "attempts": 1666,
+        "distinct_serializations": 1666,
+        "generate_score_verify_ms": 346.522583
+      },
+      "model": [
+        {
+          "expression": "(((((((((x0^x2))^~x4))^~x5))|((x1^x3))))^~x6)",
+          "cost": [
+            16,
+            9
+          ],
+          "valid": true,
+          "first_mismatch": null,
+          "rows_checked": 128
+        }
+      ],
+      "model_best": [
+        16,
+        9
+      ],
+      "verdict": "WIN"
+    },
+    {
+      "id": "F06",
+      "n": 8,
+      "rows": 256,
+      "no_ai": {
+        "method": "shannon",
+        "order": [
+          5,
+          7,
+          4,
+          0,
+          6,
+          2,
+          3,
+          1
+        ],
+        "cost": [
+          18,
+          11
+        ],
+        "by_family": {
+          "dnf": {
+            "cost": [
+              24,
+              5
+            ],
+            "method": "dnf",
+            "order": null
+          },
+          "cnf": {
+            "cost": [
+              20,
+              5
+            ],
+            "method": "cnf",
+            "order": null
+          },
+          "anf": {
+            "cost": [
+              74,
+              11
+            ],
+            "method": "anf:114",
+            "order": null
+          },
+          "shannon": {
+            "cost": [
+              18,
+              11
+            ],
+            "method": "shannon",
+            "order": [
+              5,
+              7,
+              4,
+              0,
+              6,
+              2,
+              3,
+              1
+            ]
+          },
+          "davio+": {
+            "cost": [
+              28,
+              16
+            ],
+            "method": "davio+",
+            "order": [
+              5,
+              7,
+              4,
+              0,
+              6,
+              2,
+              3,
+              1
+            ]
+          },
+          "davio-": {
+            "cost": [
+              31,
+              17
+            ],
+            "method": "davio-",
+            "order": [
+              2,
+              6,
+              0,
+              3,
+              1,
+              4,
+              7,
+              5
+            ]
+          }
+        },
+        "attempts": 1794,
+        "distinct_serializations": 1793,
+        "generate_score_verify_ms": 945.207962
+      },
+      "model": [
+        {
+          "expression": "(((((((x5^~x7))&~x4))|((((x6|~x0))&x2))))&((x1|~x3)))",
+          "cost": [
+            9,
+            5
+          ],
+          "valid": true,
+          "first_mismatch": null,
+          "rows_checked": 256
+        }
+      ],
+      "model_best": [
+        9,
+        5
+      ],
+      "verdict": "WIN"
+    }
+  ]
+}
